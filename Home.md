@@ -1,9 +1,9 @@
 Welcome to the QA-Theory wiki!
 В данном разделе я хотел бы разместить информацию по теории тестирования и обеспечения качества программного обеспечения.
 Сайты:
-https://okiseleva.blogspot.com/
-https://software-testing.org/
-https://www.learnqa.ru/
+1.https://okiseleva.blogspot.com/
+2.https://software-testing.org/
+3.https://www.learnqa.ru/
 
 Оставлю ссылки на материалы из YouTube,telegram,udemy.com
 YouTube
