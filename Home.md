@@ -11,7 +11,7 @@ YouTube
 https://www.youtube.com/c/ArtsiomRusauQALife
 2.QA With Natalia
 https://www.youtube.com/user/natasturza
-3.Marshal
+3.Alexey Marshal
 https://www.youtube.com/c/%D0%9B%D1%91%D1%88%D0%B0%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB
 
 Telegram
@@ -26,8 +26,8 @@ Telegram
 5.3.https://t.me/radioqa
 
 3.Udemy
-1.Novikov https://www.udemy.com/course/qa-specialist-from-scratch/
-2.Brodskaya https://www.udemy.com/course/software-qa-basics/
+1.Evgeniy Novikov https://www.udemy.com/course/qa-specialist-from-scratch/
+2.Maria Brodskaya https://www.udemy.com/course/software-qa-basics/
 
 4.SQL
 1.https://www.youtube.com/watch?v=PfyC39EzTmk&list=PLPPIc-4tm3YQsdhSV1qzAgDKTuMUNnPmp
